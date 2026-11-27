@@ -1,14 +1,30 @@
 # Tubeum – Radio-Katalog
 
-Radios für [Tubeum](https://oxi75.github.io/tubeum/), die Web-App, die Webradio mit Aussehen,
-Bedienung und Klang historischer Röhrenradios abspielt.
+Radios für [Tubeum](https://oxi75.github.io/tubeum/) – die Web-App, die Internetradio mit Aussehen,
+Bedienung und Klang historischer Röhrenradios abspielt. Tubeum selbst bringt kein Radiomodell mit;
+die Radios kommen aus diesem Katalog (oder als .radio-Datei).
 
-Dieser Ordner ist ein **Tubeum-Katalog**: `index.json` listet die Radios, daneben liegt je Radio
-eine `.radio`-Datei. Tubeum lädt den Katalog unter
+Tubeum lädt den Katalog unter
 
     https://oxi75.github.io/tubeum-radios/
 
-Eine `.radio`-Datei enthält nur Bilder und die Beschreibung des Geräts – keine Programme und
-keine Senderlisten.
+`index.json` listet die Radios, daneben liegt je Radio eine `.radio`-Datei. Sie enthält nur Bilder
+und die Beschreibung des Geräts – keine Programme und keine Senderlisten.
 
-Alle Rechte vorbehalten – siehe [LICENSE](LICENSE).
+## Fotos und Rechte
+
+Die Fotos zeigen – soweit unten beim Radio nicht anders angegeben – Geräte aus dem Besitz von
+Oxi75: Das fotografierte Exemplar gehörte Oxi75 zum Zeitpunkt der Aufnahmen oder gehört ihm noch.
+Alle Rechte an Fotos, Grafiken und übrigen Inhalten liegen bei Oxi75.
+
+**Erlaubt:** die Radios kostenlos nutzen und die .radio-Dateien kostenlos weitergeben (mit Hinweis
+auf den Urheber). **Nicht erlaubt:** Verkauf oder jede andere entgeltliche Weitergabe, auch als Teil
+eines anderen Angebots. Einzelheiten: [LICENSE](LICENSE).
+
+## Radios
+
+### Groß-Super-Stereo 56 (OWF Rundfunkwerke, 1956)
+
+`owf56.radio` · 2,1 MB
+
+Fantasiegerät, kein echtes Modell: Die Bilder sind mit KI erzeugt und von Oxi75 für Tubeum gestaltet und aufbereitet. „OWF Rundfunkwerke“ ist ein erfundener Hersteller.

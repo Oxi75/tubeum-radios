@@ -1,35 +1,24 @@
-Tubeum
 Copyright (c) 2026 Oxi75
-Alle Rechte vorbehalten.
 
-1. Diese Software („Tubeum“) einschließlich aller Radio-Skins (Grafiken, Skalen,
-   Manifeste, Klangprofile) und der zugehörigen Dokumentation ist urheberrechtlich geschützt.
+Lizenz für die Radios im Tubeum-Radiokatalog (die .radio-Dateien in diesem Repository und alles,
+was sie enthalten: Fotos, Grafiken, Skalen, Beschreibungen, Klangprofile).
 
-2. Jede Person darf die unter https://oxi75.github.io/tubeum/ bereitgestellte Web-App
-   kostenlos privat nutzen und als App auf eigenen Geräten installieren.
-   Den Link weiterzugeben und die App zu empfehlen ist ausdrücklich erwünscht.
+1. Die Fotos der Radios zeigen – soweit beim jeweiligen Radio nicht anders angegeben – Geräte aus
+   dem Besitz von Oxi75: Das fotografierte Exemplar gehörte Oxi75 zum Zeitpunkt der Aufnahmen oder
+   gehört ihm noch. Alle Rechte an den Fotos, Grafiken und übrigen Inhalten liegen bei Oxi75.
 
-3. Ohne vorherige schriftliche Zustimmung des Rechteinhabers ist es nicht gestattet,
-   - die Dateien der Software oder der Skins (oder Teile davon) zu kopieren und selbst
-     anzubieten, z. B. auf einer anderen Website, in einer anderen App oder als Download,
-   - die Software oder die Skins zu verändern, zu dekompilieren oder darauf aufbauende
-     Werke zu erstellen,
-   - die Software oder die Skins zu verkaufen oder anderweitig kommerziell zu verwerten,
-   soweit dies nicht gesetzlich ausdrücklich erlaubt ist.
+2. Erlaubt ist,
+   - die Radios kostenlos zu nutzen, insbesondere in Tubeum,
+   - die .radio-Dateien kostenlos weiterzugeben, sofern dieser Lizenzhinweis bzw. der Hinweis auf
+     den Urheber (Oxi75) erhalten bleibt.
 
-4. Ausgenommen sind die in THIRD-PARTY-NOTICES.md aufgeführten Bestandteile Dritter.
-   Für sie gelten ausschließlich deren eigene Lizenzen.
+3. Nicht erlaubt ist,
+   - die Radios, die .radio-Dateien oder darin enthaltene Fotos und Grafiken zu verkaufen oder auf
+     andere Weise gegen Entgelt anzubieten – auch nicht als Teil eines Pakets, einer App oder
+     eines anderen Angebots,
+   - Fotos oder Grafiken herauszulösen und als eigene auszugeben.
 
-5. Die Web-App spielt öffentlich angebotene Internet-Radiostreams ab. Programme,
-   Sendernamen und Marken gehören den jeweiligen Rundfunkanbietern. Tubeum steht in
-   keiner Verbindung zu ihnen.
+4. Marken und Gerätenamen gehören ihren jeweiligen Inhabern; die Nennung dient nur der
+   Bezeichnung des historischen Geräts.
 
-6. Die Software wird unentgeltlich und ohne Gewähr bereitgestellt. Die Haftung ist auf
-   Vorsatz und grobe Fahrlässigkeit beschränkt, soweit gesetzlich zulässig.
-
-----------------------------------------------------------------------------------------
-Summary (English): Copyright (c) 2026 Oxi75. All rights reserved. Anyone may use the hosted
-web app for free and install it on their own devices; sharing the link is welcome. Copying
-and re-hosting the app files or radio skins, modifying them, or using them commercially
-requires prior written permission.
-Third-party components are licensed under their own terms (see THIRD-PARTY-NOTICES.md).
+5. Die Radios werden kostenlos und ohne Gewähr bereitgestellt.

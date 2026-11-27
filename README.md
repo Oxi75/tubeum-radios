@@ -23,6 +23,12 @@ eines anderen Angebots. Einzelheiten: [LICENSE](LICENSE).
 
 ## Radios
 
+### unbekannt aus Shanghai (Roly, 1933)
+
+`unbekannt-aus-shanghai.radio` · 2,5 MB
+
+Fotos eines eigenen Geräts: Das fotografierte Exemplar gehörte Oxi75 zum Zeitpunkt der Aufnahmen oder gehört ihm noch. Alle Rechte bei Oxi75.
+
 ### Groß-Super-Stereo 56 (OWF Rundfunkwerke, 1956)
 
 `owf56.radio` · 2,1 MB

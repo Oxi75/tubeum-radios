@@ -20,6 +20,16 @@
       "file": "owf56.radio",
       "size": 2241235,
       "sha256": "5bc846c9512037ff943b2442d89da479b32eaba90f6180a169d5462e1c38be93"
+    },
+    {
+      "id": "zaunkoenig",
+      "name": "Zaunkönig",
+      "manufacturer": "VEB Stern-Radio Berlin (RFT)",
+      "year": 1956,
+      "format": 6,
+      "file": "zaunkoenig.radio",
+      "size": 2082217,
+      "sha256": "c6de6fb17f63c790548f456f446d8c77bf9454adb1e291e42d83f0a1e4305d25"
     }
   ]
 }

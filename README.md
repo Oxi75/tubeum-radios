@@ -34,3 +34,9 @@ Fotos eines eigenen Geräts: Das fotografierte Exemplar gehörte Oxi75 zum Zeitp
 `owf56.radio` · 2,1 MB
 
 Fantasiegerät, kein echtes Modell: Die Bilder sind mit KI erzeugt und von Oxi75 für Tubeum gestaltet und aufbereitet. „OWF Rundfunkwerke“ ist ein erfundener Hersteller.
+
+### Zaunkönig (VEB Stern-Radio Berlin (RFT), 1956)
+
+`zaunkoenig.radio` · 2,0 MB
+
+Fotos eines eigenen Geräts: Das fotografierte Exemplar gehörte Oxi75 zum Zeitpunkt der Aufnahmen oder gehört ihm noch. Alle Rechte bei Oxi75.

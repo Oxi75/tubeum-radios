@@ -29,6 +29,12 @@ eines anderen Angebots. Einzelheiten: [LICENSE](LICENSE).
 
 Fotos eines eigenen Geräts: Das fotografierte Exemplar gehörte Oxi75 zum Zeitpunkt der Aufnahmen oder gehört ihm noch. Alle Rechte bei Oxi75.
 
+### VE 301 Wn (diverse (Einheitsgerät), dieses Exemplar: Schaub, Pforzheim, 1933)
+
+`ve301wn.radio` · 2,7 MB
+
+Fotos eines eigenen Geräts: Das fotografierte Exemplar gehörte Oxi75 zum Zeitpunkt der Aufnahmen oder gehört ihm noch. Alle Rechte bei Oxi75.
+
 ### Groß-Super-Stereo 56 (OWF Rundfunkwerke, 1956)
 
 `owf56.radio` · 2,1 MB

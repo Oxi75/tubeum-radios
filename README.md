@@ -46,3 +46,9 @@ Fantasiegerät, kein echtes Modell: Die Bilder sind mit KI erzeugt und von Oxi75
 `zaunkoenig.radio` · 2,0 MB
 
 Fotos eines eigenen Geräts: Das fotografierte Exemplar gehörte Oxi75 zum Zeitpunkt der Aufnahmen oder gehört ihm noch. Alle Rechte bei Oxi75.
+
+### Sirius 423 (Philips, 1962)
+
+`philips-sirius.radio` · 1,8 MB
+
+Fotos eines eigenen Geräts: Das fotografierte Exemplar gehörte Oxi75 zum Zeitpunkt der Aufnahmen oder gehört ihm noch. Alle Rechte bei Oxi75.

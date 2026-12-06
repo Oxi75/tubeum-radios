@@ -35,6 +35,12 @@ Fotos eines eigenen Geräts: Das fotografierte Exemplar gehörte Oxi75 zum Zeitp
 
 Fotos eines eigenen Geräts: Das fotografierte Exemplar gehörte Oxi75 zum Zeitpunkt der Aufnahmen oder gehört ihm noch. Alle Rechte bei Oxi75.
 
+### 4090 Zauberklang (Grundig, 1956)
+
+`grundig4090.radio` · 2,6 MB
+
+Fotos eines eigenen Geräts: Das fotografierte Exemplar gehörte Oxi75 zum Zeitpunkt der Aufnahmen oder gehört ihm noch. Alle Rechte bei Oxi75.
+
 ### Groß-Super-Stereo 56 (OWF Rundfunkwerke, 1956)
 
 `owf56.radio` · 2,1 MB

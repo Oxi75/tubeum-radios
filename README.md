@@ -23,6 +23,12 @@ eines anderen Angebots. Einzelheiten: [LICENSE](LICENSE).
 
 ## Radios
 
+### Capella 663 (Philips)
+
+`capella663.radio` · 1,8 MB
+
+Fotos eines eigenen Geräts: Das fotografierte Exemplar gehörte Oxi75 zum Zeitpunkt der Aufnahmen oder gehört ihm noch. Alle Rechte bei Oxi75.
+
 ### unbekannt aus Shanghai (Roly, 1933)
 
 `unbekannt-aus-shanghai.radio` · 2,5 MB

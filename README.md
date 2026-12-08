@@ -64,3 +64,9 @@ Fotos eines eigenen Geräts: Das fotografierte Exemplar gehörte Oxi75 zum Zeitp
 `philips-sirius.radio` · 1,8 MB
 
 Fotos eines eigenen Geräts: Das fotografierte Exemplar gehörte Oxi75 zum Zeitpunkt der Aufnahmen oder gehört ihm noch. Alle Rechte bei Oxi75.
+
+### RF 145 (Grundig, 1966)
+
+`grundig-rf145.radio` · 1,6 MB
+
+Fotos eines eigenen Geräts: Das fotografierte Exemplar gehörte Oxi75 zum Zeitpunkt der Aufnahmen oder gehört ihm noch. Alle Rechte bei Oxi75.

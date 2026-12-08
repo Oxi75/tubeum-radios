@@ -69,6 +69,16 @@
       "file": "philips-sirius.radio",
       "size": 1907368,
       "sha256": "59bf56e41037b62f66c7569bebcae2e15b74c180b9967b5a1e9784f4787b2aa5"
+    },
+    {
+      "id": "grundig-rf145",
+      "name": "RF 145",
+      "manufacturer": "Grundig",
+      "year": 1966,
+      "format": 17,
+      "file": "grundig-rf145.radio",
+      "size": 1661640,
+      "sha256": "ac4efa2ee5d40d3b3c811393923569b944e541b4405803d4fa9544a26107283b"
     }
   ]
 }

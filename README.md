@@ -49,7 +49,7 @@ Fotos eines eigenen Geräts: Das fotografierte Exemplar gehörte Oxi75 zum Zeitp
 
 ### Groß-Super-Stereo 56 (OWF Rundfunkwerke, 1956)
 
-`owf56.radio` · 2,1 MB
+`owf56.radio` · 1,5 MB
 
 Fantasiegerät, kein echtes Modell: Die Bilder sind mit KI erzeugt und von Oxi75 für Tubeum gestaltet und aufbereitet. „OWF Rundfunkwerke“ ist ein erfundener Hersteller.
 
